@@ -24,15 +24,6 @@
     "image": "/travel/amritsar-india.jpg"
   },
   {
-    "name": "Atawa",
-    "country": "India",
-    "country_code": "IN",
-    "lat": 30.726627,
-    "lng": 76.7502525,
-    "source": "beeneverywhere",
-    "source_id": "N1427179128"
-  },
-  {
     "name": "Ayodhya",
     "country": "India",
     "country_code": "IN",
@@ -67,6 +58,18 @@
     "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sunset_at_Calangute.jpg/3840px-Sunset_at_Calangute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "image_credit": "Wikipedia",
     "image": "/travel/calangute-india.jpg"
+  },
+  {
+    "name": "Chandigarh International Airport",
+    "country": "India",
+    "country_code": "IN",
+    "lat": 30.6741923,
+    "lng": 76.7909851,
+    "source": "beeneverywhere",
+    "source_id": "R12223608",
+    "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Terminal_Building_-_Chandigarh_International_Airport_-_Mohali_2016-08-04_5875.JPG/3840px-Terminal_Building_-_Chandigarh_International_Airport_-_Mohali_2016-08-04_5875.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_credit": "Wikipedia",
+    "image": "/travel/chandigarh-international-airport-india.jpg"
   },
   {
     "name": "Coonoor",
